@@ -4,7 +4,7 @@ import { ShoppingBag, Search, Menu, X, Plus, Minus, Trash2, ShieldCheck, Package
 import { isSupabaseConfigured, supabase } from "./supabase";
 
 const STORE = "Multiservices Proximité Mafatihoul Bisri";
-const whatsapp = import.meta.env.VITE_WHATSAPP_NUMBER || "221772091188";
+const whatsapp = import.meta.env.VITE_WHATSAPP_NUMBER || "221772091183";
 const demoProducts = [
   { id:"demo-1", name:"Chaussures hommes", category:"Chaussures hommes", description:"Chaussures élégantes et confortables pour tous les jours.", price:15000, old_price:18000, stock:8, image_url:"https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=900&q=85", featured:true, active:true },
   { id:"demo-2", name:"Chaussures femmes", category:"Chaussures femmes", description:"Une collection chic et confortable.", price:12000, old_price:null, stock:6, image_url:"https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85", featured:true, active:true },
